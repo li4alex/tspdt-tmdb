@@ -247145,12 +247145,6 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
-            },
-            {
-              "logo_path": "/pDodO7jgdP0eYO1vP2Dwu9YjeVJ.png",
-              "provider_id": 638,
-              "provider_name": "Public Domain Movies",
-              "display_priority": 7
             }
           ]
         },
@@ -521919,17 +521913,6 @@
             }
           ]
         },
-        "AL": {
-          "link": "https://www.themoviedb.org/movie/1891-the-empire-strikes-back/watch?locale=AL",
-          "flatrate": [
-            {
-              "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-              "provider_id": 337,
-              "provider_name": "Disney Plus",
-              "display_priority": 3
-            }
-          ]
-        },
         "AR": {
           "link": "https://www.themoviedb.org/movie/1891-the-empire-strikes-back/watch?locale=AR",
           "flatrate": [
@@ -523998,12 +523981,6 @@
               "provider_id": 337,
               "provider_name": "Disney Plus",
               "display_priority": 4
-            },
-            {
-              "logo_path": "/tP54PxI3PdGTGpuY3CNr0rOVDjd.png",
-              "provider_id": 497,
-              "provider_name": "Tele2 Play",
-              "display_priority": 20
             }
           ],
           "rent": [
@@ -683460,6 +683437,12 @@
               "display_priority": 5
             },
             {
+              "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
+            },
+            {
               "logo_path": "/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png",
               "provider_id": 40,
               "provider_name": "CHILI",
@@ -705699,6 +705682,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 5
+            },
+            {
+              "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
             }
           ],
           "rent": [
@@ -777050,14 +777039,6 @@
               "provider_id": 10,
               "provider_name": "Amazon Video",
               "display_priority": 34
-            }
-          ],
-          "flatrate": [
-            {
-              "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
-              "provider_id": 257,
-              "provider_name": "fuboTV",
-              "display_priority": 12
             }
           ],
           "rent": [
@@ -974382,6 +974363,12 @@
               "display_priority": 33
             },
             {
+              "logo_path": "/5sfivEdalxJRF96pcTQ8bffu05s.png",
+              "provider_id": 685,
+              "provider_name": "Cine+ OCS Amazon Channel ",
+              "display_priority": 41
+            },
+            {
               "logo_path": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
               "provider_id": 201,
               "provider_name": "MUBI Amazon Channel",
@@ -974480,6 +974467,12 @@
             }
           ],
           "flatrate": [
+            {
+              "logo_path": "/s0LTQeKG3gJrLMJYGqTdimLkwox.png",
+              "provider_id": 642,
+              "provider_name": "STUDIOCANAL PRESENTS Apple TV Channel",
+              "display_priority": 41
+            },
             {
               "logo_path": "/g7BsbL25SKZVg365NCENaZNVrEF.png",
               "provider_id": 1747,
