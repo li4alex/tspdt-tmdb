@@ -84556,12 +84556,6 @@
               "display_priority": 14
             },
             {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
-            },
-            {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
               "provider_id": 10,
               "provider_name": "Amazon Video",
@@ -108148,6 +108142,12 @@
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=BM",
           "ads": [
             {
+              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
+              "provider_id": 559,
+              "provider_name": "Filmzie",
+              "display_priority": 16
+            },
+            {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
               "provider_name": "Plex",
@@ -108410,12 +108410,6 @@
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=CA",
           "ads": [
             {
-              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
-              "provider_id": 559,
-              "provider_name": "Filmzie",
-              "display_priority": 63
-            },
-            {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
               "provider_name": "Plex",
@@ -108623,12 +108617,6 @@
         "CL": {
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=CL",
           "ads": [
-            {
-              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
-              "provider_id": 559,
-              "provider_name": "Filmzie",
-              "display_priority": 16
-            },
             {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
@@ -109241,6 +109229,12 @@
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=EE",
           "ads": [
             {
+              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
+              "provider_id": 559,
+              "provider_name": "Filmzie",
+              "display_priority": 15
+            },
+            {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
               "provider_name": "Plex",
@@ -109608,12 +109602,6 @@
               "provider_id": 538,
               "provider_name": "Plex",
               "display_priority": 26
-            },
-            {
-              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
-              "provider_id": 559,
-              "provider_name": "Filmzie",
-              "display_priority": 31
             }
           ],
           "buy": [
@@ -109893,6 +109881,12 @@
         "GF": {
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=GF",
           "ads": [
+            {
+              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
+              "provider_id": 559,
+              "provider_name": "Filmzie",
+              "display_priority": 15
+            },
             {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
@@ -111333,12 +111327,6 @@
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=MC",
           "ads": [
             {
-              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
-              "provider_id": 559,
-              "provider_name": "Filmzie",
-              "display_priority": 14
-            },
-            {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
               "provider_name": "Plex",
@@ -111371,6 +111359,12 @@
         "MD": {
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=MD",
           "ads": [
+            {
+              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
+              "provider_id": 559,
+              "provider_name": "Filmzie",
+              "display_priority": 15
+            },
             {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
@@ -113017,6 +113011,12 @@
         "SM": {
           "link": "https://www.themoviedb.org/movie/961-the-general/watch?locale=SM",
           "ads": [
+            {
+              "logo_path": "/mWYM01PPElsKzpAVqGWW4Bg6jXr.png",
+              "provider_id": 559,
+              "provider_name": "Filmzie",
+              "display_priority": 16
+            },
             {
               "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
               "provider_id": 538,
@@ -144494,6 +144494,12 @@
         "US": {
           "link": "https://www.themoviedb.org/movie/301-rio-bravo/watch?locale=US",
           "ads": [
+            {
+              "logo_path": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png",
+              "provider_id": 299,
+              "provider_name": "Sling TV",
+              "display_priority": 78
+            },
             {
               "logo_path": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png",
               "provider_id": 2409,
@@ -197359,12 +197365,6 @@
               "display_priority": 146
             },
             {
-              "logo_path": "/7cWl92bKom5hjRVIwJuqrHUhlkZ.png",
-              "provider_id": 1963,
-              "provider_name": "Xumo Play",
-              "display_priority": 171
-            },
-            {
               "logo_path": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
               "provider_id": 73,
               "provider_name": "Tubi TV",
@@ -220283,12 +220283,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -304408,12 +304402,6 @@
               "display_priority": 21
             },
             {
-              "logo_path": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png",
-              "provider_id": 484,
-              "provider_name": "Claro tv+",
-              "display_priority": 22
-            },
-            {
               "logo_path": "/yClT9jNAIkcURgRTisPvtHPlJcS.png",
               "provider_id": 2142,
               "provider_name": "MGM+ Apple TV Channel",
@@ -304596,12 +304584,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -311734,7 +311716,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             },
             {
               "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
@@ -334415,14 +334397,6 @@
               "display_priority": 102
             }
           ],
-          "free": [
-            {
-              "logo_path": "/eAQSiUIYGayf7UZZeROHAcs2piU.png",
-              "provider_id": 541,
-              "provider_name": "rtve",
-              "display_priority": 24
-            }
-          ],
           "rent": [
             {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
@@ -335792,12 +335766,6 @@
               "provider_id": 1773,
               "provider_name": "SkyShowtime",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/s4enqszmJbJ4QxAelWq3maFptO5.png",
-              "provider_id": 472,
-              "provider_name": "NLZIET",
-              "display_priority": 23
             },
             {
               "logo_path": "/dQCTkiSZeOGclP49hGfrDehAvta.png",
@@ -413738,6 +413706,14 @@
               "display_priority": 33
             }
           ],
+          "flatrate": [
+            {
+              "logo_path": "/zbjcrRm5e6IQUx8XC5JMFnyHRz1.png",
+              "provider_id": 373,
+              "provider_name": "Go3",
+              "display_priority": 9
+            }
+          ],
           "rent": [
             {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
@@ -432306,14 +432282,6 @@
               "display_priority": 34
             }
           ],
-          "flatrate": [
-            {
-              "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
-              "provider_id": 1838,
-              "provider_name": "Tivify",
-              "display_priority": 53
-            }
-          ],
           "rent": [
             {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
@@ -441086,6 +441054,12 @@
               "provider_id": 63,
               "provider_name": "Filmin",
               "display_priority": 10
+            },
+            {
+              "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
+              "provider_id": 1838,
+              "provider_name": "Tivify",
+              "display_priority": 53
             },
             {
               "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
@@ -453717,14 +453691,6 @@
               "display_priority": 34
             }
           ],
-          "flatrate": [
-            {
-              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-              "provider_id": 257,
-              "provider_name": "fuboTV",
-              "display_priority": 13
-            }
-          ],
           "rent": [
             {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
@@ -455040,7 +455006,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             },
             {
               "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
@@ -500686,12 +500652,6 @@
           ],
           "flatrate": [
             {
-              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-              "provider_id": 257,
-              "provider_name": "fuboTV",
-              "display_priority": 13
-            },
-            {
               "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
               "provider_id": 1838,
               "provider_name": "Tivify",
@@ -502822,12 +502782,6 @@
           ],
           "flatrate": [
             {
-              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-              "provider_id": 257,
-              "provider_name": "fuboTV",
-              "display_priority": 15
-            },
-            {
               "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
               "provider_id": 2383,
               "provider_name": "Philo",
@@ -504397,6 +504351,12 @@
             }
           ],
           "flatrate": [
+            {
+              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+              "provider_id": 257,
+              "provider_name": "fuboTV",
+              "display_priority": 15
+            },
             {
               "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
               "provider_id": 1825,
@@ -539585,6 +539545,12 @@
               "provider_id": 258,
               "provider_name": "Criterion Channel",
               "display_priority": 24
+            },
+            {
+              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+              "provider_id": 257,
+              "provider_name": "fuboTV",
+              "display_priority": 90
             }
           ],
           "rent": [
@@ -573934,6 +573900,14 @@
               "display_priority": 44
             }
           ],
+          "flatrate": [
+            {
+              "logo_path": "/elu5IKQ5snXkDIUySRDwMErwfVw.png",
+              "provider_id": 361,
+              "provider_name": "TCM",
+              "display_priority": 104
+            }
+          ],
           "free": [
             {
               "logo_path": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
@@ -601880,17 +601854,6 @@
               "provider_id": 2557,
               "provider_name": "Cinobo",
               "display_priority": 71
-            }
-          ]
-        },
-        "PT": {
-          "link": "https://www.themoviedb.org/movie/11902-podzemlje/watch?locale=PT",
-          "ads": [
-            {
-              "logo_path": "/1TajpZ5Rey6I0rZK58A5X0opwKt.png",
-              "provider_id": 452,
-              "provider_name": "RTPplay",
-              "display_priority": 12
             }
           ]
         },
@@ -648360,7 +648323,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             },
             {
               "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
@@ -674133,12 +674096,6 @@
           "link": "https://www.themoviedb.org/movie/618-the-birth-of-a-nation/watch?locale=SK",
           "flatrate": [
             {
-              "logo_path": "/8S5fZVpap1NmkhdNM86byhFi3pt.png",
-              "provider_id": 628,
-              "provider_name": "Edisonline",
-              "display_priority": 26
-            },
-            {
               "logo_path": "/e1L7WKKO6QQQbNvwmeNtjrkhlxu.png",
               "provider_id": 2623,
               "provider_name": "Artiflix",
@@ -691855,12 +691812,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -715391,7 +715342,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             },
             {
               "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
@@ -721935,12 +721886,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             }
           ]
         },
@@ -724993,6 +724938,12 @@
           "link": "https://www.themoviedb.org/movie/4995-boogie-nights/watch?locale=AT",
           "buy": [
             {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 6
+            },
+            {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
               "provider_id": 2,
               "provider_name": "Apple TV Store",
@@ -725620,6 +725571,12 @@
               "display_priority": 8
             },
             {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 10
+            },
+            {
               "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
               "provider_id": 192,
               "provider_name": "YouTube",
@@ -725931,6 +725888,12 @@
             }
           ],
           "flatrate": [
+            {
+              "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
+              "provider_id": 1838,
+              "provider_name": "Tivify",
+              "display_priority": 53
+            },
             {
               "logo_path": "/eqhqiknm6sMTyIPLJdxUQSRYYN3.png",
               "provider_id": 2561,
@@ -808667,6 +808630,14 @@
         },
         "EC": {
           "link": "https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=EC",
+          "ads": [
+            {
+              "logo_path": "/qZ2joOLvpigsdDmqJArS1pt7YxU.png",
+              "provider_id": 2302,
+              "provider_name": "Mercado Play",
+              "display_priority": 33
+            }
+          ],
           "flatrate": [
             {
               "logo_path": "/9YQ72ILfrdPmu6i7EETd7JYQa0U.png",
@@ -895056,12 +895027,6 @@
           "link": "https://www.themoviedb.org/movie/43838-young-mr-lincoln/watch?locale=US",
           "ads": [
             {
-              "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
-              "provider_id": 2383,
-              "provider_name": "Philo",
-              "display_priority": 24
-            },
-            {
               "logo_path": "/iS5etKRskm6MU7gZ5T4MEiler0g.png",
               "provider_id": 207,
               "provider_name": "The Roku Channel",
@@ -929208,12 +929173,6 @@
               "display_priority": 14
             },
             {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
-            },
-            {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
               "provider_id": 10,
               "provider_name": "Amazon Video",
@@ -939853,12 +939812,6 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
-            },
-            {
-              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
-              "provider_id": 638,
-              "provider_name": "Public Domain Movies",
-              "display_priority": 6
             }
           ]
         },
@@ -940376,12 +940329,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -972219,12 +972166,6 @@
               "provider_id": 149,
               "provider_name": "Movistar Plus+ Ficción Total ",
               "display_priority": 8
-            },
-            {
-              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-              "provider_id": 257,
-              "provider_name": "fuboTV",
-              "display_priority": 13
             }
           ],
           "rent": [
@@ -973494,6 +973435,14 @@
               "display_priority": 44
             }
           ],
+          "flatrate": [
+            {
+              "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+              "provider_id": 257,
+              "provider_name": "fuboTV",
+              "display_priority": 15
+            }
+          ],
           "rent": [
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -973775,12 +973724,6 @@
               "provider_id": 35,
               "provider_name": "Rakuten TV",
               "display_priority": 10
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -974803,6 +974746,25 @@
               "provider_id": 10,
               "provider_name": "Amazon Video",
               "display_priority": 46
+            }
+          ]
+        },
+        "TW": {
+          "link": "https://www.themoviedb.org/movie/31767-the-devils/watch?locale=TW",
+          "buy": [
+            {
+              "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+              "provider_id": 2,
+              "provider_name": "Apple TV Store",
+              "display_priority": 9
+            }
+          ],
+          "rent": [
+            {
+              "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+              "provider_id": 2,
+              "provider_name": "Apple TV Store",
+              "display_priority": 9
             }
           ]
         },
@@ -1027002,6 +1026964,17 @@
             }
           ]
         },
+        "SK": {
+          "link": "https://www.themoviedb.org/movie/11656-jungfrukallan/watch?locale=SK",
+          "flatrate": [
+            {
+              "logo_path": "/8S5fZVpap1NmkhdNM86byhFi3pt.png",
+              "provider_id": 628,
+              "provider_name": "Edisonline",
+              "display_priority": 26
+            }
+          ]
+        },
         "US": {
           "link": "https://www.themoviedb.org/movie/11656-jungfrukallan/watch?locale=US",
           "buy": [
@@ -1029157,12 +1029130,6 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
-            },
-            {
-              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
-              "provider_id": 638,
-              "provider_name": "Public Domain Movies",
-              "display_priority": 6
             }
           ]
         },
@@ -1032277,12 +1032244,6 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 7
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             }
           ]
         },
@@ -1033902,6 +1033863,17 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 13
+            }
+          ]
+        },
+        "SE": {
+          "link": "https://www.themoviedb.org/movie/44190-they-live-by-night/watch?locale=SE",
+          "flatrate": [
+            {
+              "logo_path": "/byDe5HgdYCjgV4QhkbGxKRyBaCh.png",
+              "provider_id": 497,
+              "provider_name": "Tele2 Play",
+              "display_priority": 20
             }
           ]
         }
@@ -1041500,12 +1041472,6 @@
               "provider_id": 2173,
               "provider_name": "Anime Digital Network Amazon Channel",
               "display_priority": 67
-            },
-            {
-              "logo_path": "/e3LzQ0ntsFmX0HGmfoiAwBdGQNU.png",
-              "provider_id": 2876,
-              "provider_name": "Mangas Amazon Channel",
-              "display_priority": 76
             }
           ]
         },
@@ -1042026,12 +1041992,6 @@
               "provider_id": 2173,
               "provider_name": "Anime Digital Network Amazon Channel",
               "display_priority": 74
-            },
-            {
-              "logo_path": "/e3LzQ0ntsFmX0HGmfoiAwBdGQNU.png",
-              "provider_id": 2876,
-              "provider_name": "Mangas Amazon Channel",
-              "display_priority": 128
             }
           ],
           "rent": [
@@ -1054356,12 +1054316,6 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
             },
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -1075243,12 +1075197,6 @@
           ],
           "flatrate": [
             {
-              "logo_path": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
-              "provider_id": 29,
-              "provider_name": "Sky Go",
-              "display_priority": 18
-            },
-            {
               "logo_path": "/qqzoWizF4BU6MbUPFTXqSXasuL3.png",
               "provider_id": 642,
               "provider_name": "STUDIOCANAL PRESENTS Apple TV Channel",
@@ -1075468,14 +1075416,6 @@
               "provider_id": 10,
               "provider_name": "Amazon Video",
               "display_priority": 43
-            }
-          ],
-          "flatrate": [
-            {
-              "logo_path": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
-              "provider_id": 29,
-              "provider_name": "Sky Go",
-              "display_priority": 10
             }
           ],
           "rent": [
@@ -1125361,7 +1125301,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             }
           ],
           "rent": [
@@ -1191912,6 +1191852,12 @@
               "display_priority": 166
             },
             {
+              "logo_path": "/7cWl92bKom5hjRVIwJuqrHUhlkZ.png",
+              "provider_id": 1963,
+              "provider_name": "Xumo Play",
+              "display_priority": 171
+            },
+            {
               "logo_path": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
               "provider_id": 73,
               "provider_name": "Tubi TV",
@@ -1192636,6 +1192582,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 7
+            },
+            {
+              "logo_path": "/gxOWpPOB8spgyYeV4bEwCLMDtQm.png",
+              "provider_id": 1856,
+              "provider_name": "Magenta TV",
+              "display_priority": 8
             },
             {
               "logo_path": "/t0q9c8oABop8dkiTlDUI75hEsVq.png",
@@ -1196186,7 +1196138,7 @@
               "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
               "provider_id": 8,
               "provider_name": "Netflix",
-              "display_priority": 2
+              "display_priority": 3
             },
             {
               "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
@@ -1199083,6 +1199035,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 6
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 40
             }
           ],
           "flatrate": [
@@ -1199099,6 +1199057,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 6
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 40
             }
           ]
         },
@@ -1200501,12 +1200465,28 @@
         },
         "RO": {
           "link": "https://www.themoviedb.org/movie/641-requiem-for-a-dream/watch?locale=RO",
+          "buy": [
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
+            }
+          ],
           "flatrate": [
             {
               "logo_path": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png",
               "provider_id": 2358,
               "provider_name": "Lionsgate+ Amazon Channel",
               "display_priority": 41
+            }
+          ],
+          "rent": [
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
             }
           ]
         },
@@ -1215600,12 +1215580,6 @@
               "display_priority": 14
             },
             {
-              "logo_path": "/3UqzDFb5jjMBZTNtpxqlzg5LS1C.png",
-              "provider_id": 622,
-              "provider_name": "Sunrise TV",
-              "display_priority": 31
-            },
-            {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
               "provider_id": 10,
               "provider_name": "Amazon Video",
@@ -1216291,12 +1216265,6 @@
               "provider_id": 1773,
               "provider_name": "SkyShowtime",
               "display_priority": 14
-            },
-            {
-              "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
-              "provider_id": 1838,
-              "provider_name": "Tivify",
-              "display_priority": 53
             },
             {
               "logo_path": "/dQCTkiSZeOGclP49hGfrDehAvta.png",
@@ -1246135,6 +1246103,12 @@
               "provider_id": 339,
               "provider_name": "MovistarTV",
               "display_priority": 10
+            },
+            {
+              "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+              "provider_id": 1825,
+              "provider_name": "HBO Max Amazon Channel",
+              "display_priority": 69
             }
           ],
           "rent": [
@@ -1247274,6 +1247248,12 @@
               "provider_id": 1899,
               "provider_name": "HBO Max",
               "display_priority": 11
+            },
+            {
+              "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+              "provider_id": 1825,
+              "provider_name": "HBO Max Amazon Channel",
+              "display_priority": 18
             },
             {
               "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
@@ -1265870,12 +1265850,6 @@
               "provider_id": 63,
               "provider_name": "Filmin",
               "display_priority": 10
-            },
-            {
-              "logo_path": "/kbqOWAT52UIK7MJfhcfwriUGYTL.png",
-              "provider_id": 1838,
-              "provider_name": "Tivify",
-              "display_priority": 53
             },
             {
               "logo_path": "/eqhqiknm6sMTyIPLJdxUQSRYYN3.png",
@@ -1286708,6 +1286682,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 6
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 48
             }
           ],
           "flatrate": [
@@ -1286730,6 +1286710,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 6
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 48
             }
           ]
         },
@@ -1287299,6 +1287285,12 @@
               "provider_id": 35,
               "provider_name": "Rakuten TV",
               "display_priority": 28
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 40
             }
           ],
           "flatrate": [
@@ -1287327,6 +1287319,12 @@
               "provider_id": 35,
               "provider_name": "Rakuten TV",
               "display_priority": 28
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 40
             }
           ]
         },
@@ -1287461,6 +1287459,12 @@
               "provider_id": 426,
               "provider_name": "SF Anytime",
               "display_priority": 16
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 46
             }
           ],
           "flatrate": [
@@ -1287495,6 +1287499,12 @@
               "provider_id": 426,
               "provider_name": "SF Anytime",
               "display_priority": 16
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 46
             }
           ]
         },
@@ -1288589,6 +1288599,12 @@
               "provider_id": 431,
               "provider_name": "TV 2 Play",
               "display_priority": 17
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 48
             }
           ],
           "flatrate": [
@@ -1288635,6 +1288651,12 @@
               "provider_id": 431,
               "provider_name": "TV 2 Play",
               "display_priority": 17
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 48
             }
           ]
         },
@@ -1288920,12 +1288942,28 @@
         },
         "RO": {
           "link": "https://www.themoviedb.org/movie/2493-the-princess-bride/watch?locale=RO",
+          "buy": [
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
+            }
+          ],
           "flatrate": [
             {
               "logo_path": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png",
               "provider_id": 2358,
               "provider_name": "Lionsgate+ Amazon Channel",
               "display_priority": 41
+            }
+          ],
+          "rent": [
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 35
             }
           ]
         },
@@ -1312398,12 +1312436,6 @@
             }
           ],
           "flatrate": [
-            {
-              "logo_path": "/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
-              "provider_id": 11,
-              "provider_name": "MUBI",
-              "display_priority": 17
-            },
             {
               "logo_path": "/xiiodRUXebLtKOGKhoseLST1V74.png",
               "provider_id": 201,
@@ -1346323,6 +1346355,12 @@
           "link": "https://www.themoviedb.org/movie/839-duel/watch?locale=AT",
           "buy": [
             {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 6
+            },
+            {
               "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
               "provider_id": 2,
               "provider_name": "Apple TV Store",
@@ -1346646,6 +1346684,12 @@
               "provider_id": 130,
               "provider_name": "Sky Store",
               "display_priority": 14
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 71
             }
           ],
           "flatrate": [
@@ -1346816,6 +1346860,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 8
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 10
             },
             {
               "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
@@ -1367576,6 +1367626,14 @@
               "display_priority": 44
             }
           ],
+          "flatrate": [
+            {
+              "logo_path": "/elu5IKQ5snXkDIUySRDwMErwfVw.png",
+              "provider_id": 361,
+              "provider_name": "TCM",
+              "display_priority": 104
+            }
+          ],
           "rent": [
             {
               "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
@@ -1371687,12 +1371745,6 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
-            },
-            {
-              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
-              "provider_id": 638,
-              "provider_name": "Public Domain Movies",
-              "display_priority": 19
             }
           ]
         },
@@ -1373070,6 +1373122,12 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
+            },
+            {
+              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
+              "provider_id": 638,
+              "provider_name": "Public Domain Movies",
+              "display_priority": 6
             }
           ]
         },
@@ -1373210,6 +1373268,12 @@
               "provider_id": 2791,
               "provider_name": "JustWatch TV Beta",
               "display_priority": 5
+            },
+            {
+              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
+              "provider_id": 638,
+              "provider_name": "Public Domain Movies",
+              "display_priority": 21
             }
           ]
         },
@@ -1424261,12 +1424325,6 @@
               "display_priority": 171
             },
             {
-              "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
-              "provider_id": 1899,
-              "provider_name": "HBO Max",
-              "display_priority": 216
-            },
-            {
               "logo_path": "/1nE8B1tpQpBPkbLjtGpXxwxIqKe.png",
               "provider_id": 1806,
               "provider_name": "Studiocanal Presents ALLSTARS Amazon Channel",
@@ -1428575,6 +1428633,12 @@
               "provider_id": 2,
               "provider_name": "Apple TV Store",
               "display_priority": 7
+            },
+            {
+              "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+              "provider_id": 10,
+              "provider_name": "Amazon Video",
+              "display_priority": 71
             }
           ],
           "rent": [
@@ -1431207,17 +1431271,6 @@
               "provider_id": 638,
               "provider_name": "Public Domain Movies",
               "display_priority": 21
-            }
-          ]
-        },
-        "ZM": {
-          "link": "https://www.themoviedb.org/movie/121379-lady-windermere-s-fan/watch?locale=ZM",
-          "free": [
-            {
-              "logo_path": "/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png",
-              "provider_id": 638,
-              "provider_name": "Public Domain Movies",
-              "display_priority": 6
             }
           ]
         }
